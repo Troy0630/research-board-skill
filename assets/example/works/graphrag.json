@@ -1,0 +1,21 @@
+{
+  "id": "graphrag",
+  "name": "GraphRAG",
+  "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+  "kind": "paper",
+  "date": "2024-04",
+  "org": null,
+  "venue": null,
+  "url": "https://arxiv.org/abs/2404.16130",
+  "track": "retrieval",
+  "tags": ["图索引", "全局问题", "查询聚焦摘要"],
+  "contrib": "先用 LLM 从文档抽实体知识图谱，再给紧密相关的实体群预生成摘要，用来回答面向整个语料的全局问题。",
+  "problem": "RAG 答不了“数据集的主要主题是什么”这类面向整个语料的全局问题，它本质上是查询聚焦摘要；已有的查询聚焦摘要方法又扩展不到 RAG 索引的文本规模。",
+  "idea": "两阶段建图索引：先从源文档推导实体知识图谱，再为所有紧密相关的实体群预生成社区摘要。提问时每个社区摘要各生成一个部分回答，最后把所有部分回答汇总成最终回答。",
+  "result": "在约 100 万 token 规模的数据集上，针对一类全局理解问题，生成答案的全面性和多样性明显优于常规 RAG 基线。",
+  "caveat": "评价维度是全面性和多样性，摘要没有说明打分方式和具体数值。",
+  "builds_on": ["rag"],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2024-04-24）",
+  "verified": true
+}

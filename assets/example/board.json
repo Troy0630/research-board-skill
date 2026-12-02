@@ -1,0 +1,22 @@
+{
+  "title": "示例：检索增强与 Agent 记忆",
+  "subtitle": "12 项工作，用来演示看板格式；除 Zep 读了全文外，其余只读了 arXiv 摘要",
+  "tracks": [
+    {"key": "retrieval", "name": "检索增强", "color": "#2a8fa8", "desc": "给模型接外部检索的方法"},
+    {"key": "memory", "name": "记忆系统", "color": "#2e9e5b", "desc": "让 agent 跨会话记住信息的系统"},
+    {"key": "eval", "name": "评测与分析", "color": "#c0392b", "desc": "长上下文和长期记忆的基准与分析"}
+  ],
+  "kinds": {
+    "paper": "论文",
+    "benchmark": "基准",
+    "survey": "综述",
+    "system": "系统",
+    "product": "产品",
+    "report": "报告"
+  },
+  "stages": [
+    {"name": "检索增强生成", "from": null, "to": "2023-06", "color": "#e8eefb", "note": "示意：以检索补充参数知识为主"},
+    {"name": "长期记忆与评测", "from": "2023-07", "to": null, "color": "#fbe6e6", "note": "示意：记忆系统和长期记忆基准增多"}
+  ],
+  "heatmap": {}
+}

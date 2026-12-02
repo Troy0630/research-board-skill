@@ -1,0 +1,21 @@
+{
+  "id": "hipporag",
+  "name": "HippoRAG",
+  "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+  "kind": "paper",
+  "date": "2024-05",
+  "org": null,
+  "venue": "NeurIPS 2024",
+  "url": "https://arxiv.org/abs/2405.14831",
+  "track": "retrieval",
+  "tags": ["知识图谱", "个性化 PageRank", "多跳问答"],
+  "contrib": "受海马体索引理论启发，结合 LLM、知识图谱和个性化 PageRank，单步检索就能做多跳问答。",
+  "problem": "即使用了 RAG，LLM 仍难以在预训练之后高效整合大量新经验。",
+  "idea": "模仿新皮层和海马体在人类记忆中的分工，协同使用 LLM、知识图谱和个性化 PageRank 算法做检索。",
+  "result": "多跳问答上比现有 RAG 方法最多高 20%；单步检索达到或超过 IRCoT 这类迭代检索的效果，成本低 10–30 倍，速度快 6–13 倍；把 HippoRAG 接进 IRCoT 还有进一步提升。",
+  "caveat": "“最多高 20%”是最好情况，摘要没有说明是绝对点数还是相对提升。",
+  "builds_on": ["rag", "ircot"],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2024-05-23，备注写明 NeurIPS 2024）",
+  "verified": true
+}

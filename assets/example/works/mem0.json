@@ -1,0 +1,21 @@
+{
+  "id": "mem0",
+  "name": "Mem0",
+  "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+  "kind": "system",
+  "date": "2025-04",
+  "org": null,
+  "venue": null,
+  "url": "https://arxiv.org/abs/2504.19413",
+  "track": "memory",
+  "tags": ["记忆抽取", "图记忆", "部署成本"],
+  "contrib": "从对话中动态抽取、合并、检索关键信息的记忆架构，另有用图表示关系的增强版。",
+  "problem": "固定上下文窗口让 LLM 难以在长时间的多会话对话中保持一致。",
+  "idea": "持续从对话中抽取、合并和检索重要信息；增强版用图结构表示对话元素之间的复杂关系。",
+  "result": "在 LOCOMO 上与六类基线对比，单跳、时间、多跳、开放域四类问题上都优于现有记忆系统；LLM-as-a-Judge 指标比 OpenAI 相对高 26%，图记忆版总分比基础版高约 2%；相比全上下文方法，p95 延迟低 91%，token 成本省 90% 以上。",
+  "caveat": "评测由作者完成，26% 是相对提升。只读了摘要，没有核对具体对比了哪些系统，所以 builds_on 留空。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2025-04-28）",
+  "verified": true
+}

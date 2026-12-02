@@ -1,0 +1,21 @@
+{
+  "id": "rag",
+  "name": "RAG",
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "kind": "paper",
+  "date": "2020-05",
+  "org": null,
+  "venue": "NeurIPS 2020",
+  "url": "https://arxiv.org/abs/2005.11401",
+  "track": "retrieval",
+  "tags": ["检索增强生成", "非参数记忆", "开放域问答"],
+  "contrib": "把预训练 seq2seq 模型和 Wikipedia 稠密向量索引结合，提出通用的检索增强生成微调方法。",
+  "problem": "预训练模型把知识存在参数里，难以精确调用、给出出处或更新，在知识密集型任务上落后于专用架构。",
+  "idea": "参数记忆用预训练 seq2seq 模型，非参数记忆用 Wikipedia 的稠密向量索引，由预训练神经检索器访问；比较整段生成共用同一批段落、每个 token 可换段落两种形式。",
+  "result": "摘要称在三个开放域问答任务上达到当时最佳，优于纯参数 seq2seq 模型和任务专用的检索加抽取架构；生成任务上比纯参数基线更具体、多样、符合事实。",
+  "caveat": "只读了摘要，没有记录具体数据集和分数；“当时最佳”指 2020 年的结果。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2020-05-22，备注写明 NeurIPS 2020）",
+  "verified": true
+}

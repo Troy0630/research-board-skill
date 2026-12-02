@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>研究看板</title>
+<link rel="stylesheet" href="assets/style.css?v=0">
+</head>
+<body class="board">
+<header id="top">
+  <div class="title"><h1 id="title">研究看板</h1><span id="stat"></span></div>
+  <div class="ctrl">
+    <div class="tabs" id="tabs">
+      <button type="button" data-v="mind" class="on">思维导图</button>
+      <button type="button" data-v="lane">泳道时间线</button>
+      <button type="button" data-v="tree">演化树</button>
+      <a href="trends.html">发展趋势</a>
+    </div>
+    <input id="q" type="search" placeholder="搜索名称、标签、机构、做法">
+    <select id="kind"><option value="">全部类型</option></select>
+    <select id="org"><option value="">全部机构</option></select>
+    <label><input type="checkbox" id="vonly"> 仅已核实</label>
+    <span id="mindctl" class="grp">展开到第
+      <select id="mlevel"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="99">全部</option></select> 层
+      <button type="button" id="mexp">全部展开</button><button type="button" id="mcol">只看赛道</button><button type="button" id="mfit">适应屏幕</button><button type="button" id="mzout" title="缩小">－</button><button type="button" id="mzin" title="放大">＋</button></span>
+    <span id="lanectl" class="grp"><label><input type="checkbox" id="alledges"> 显示全部继承线</label>
+      <label>缩放 <input type="range" id="zoom" min="8" max="48" value="22"></label></span>
+  </div>
+  <div class="chips" id="chips"></div>
+</header>
+<main id="main">
+  <section id="view"></section>
+  <aside id="drawer" class="hide"></aside>
+</main>
+<script src="data/board.js?v=0"></script>
+<script src="data/works.js?v=0"></script>
+<script src="data/details.js?v=0"></script>
+<script src="assets/common.js?v=0"></script>
+<script src="assets/mindmap.js?v=0"></script>
+<script src="assets/views.js?v=0"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "id": "self-rag",
+  "name": "Self-RAG",
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "kind": "paper",
+  "date": "2023-10",
+  "org": null,
+  "venue": null,
+  "url": "https://arxiv.org/abs/2310.11511",
+  "track": "retrieval",
+  "tags": ["自适应检索", "反思 token", "事实性"],
+  "contrib": "训练模型用反思 token 自己决定何时检索，并评判检索段落和自身生成，推理时行为可调。",
+  "problem": "不管需不需要都检索固定数量的段落，会降低模型的通用性，也可能生成没有帮助的回答。",
+  "idea": "训练单个语言模型按需检索段落，并用称为反思 token 的特殊 token 评价检索段落和自己的生成；生成反思 token 让推理阶段可以按任务需要调整行为。",
+  "result": "摘要称 7B 和 13B 版本在开放域问答、推理和事实核查任务上优于 ChatGPT 和检索增强的 Llama2-chat，长文本生成的事实性和引用准确率也有明显提升。",
+  "caveat": "摘要没有给出具体分数；对比对象是 2023 年的模型。",
+  "builds_on": ["rag"],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2023-10-17）",
+  "verified": true
+}

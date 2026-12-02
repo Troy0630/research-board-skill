@@ -1,0 +1,21 @@
+{
+  "id": "locomo",
+  "name": "LoCoMo",
+  "title": "Evaluating Very Long-Term Conversational Memory of LLM Agents",
+  "kind": "benchmark",
+  "date": "2024-02",
+  "org": null,
+  "venue": null,
+  "url": "https://arxiv.org/abs/2402.17753",
+  "track": "eval",
+  "tags": ["超长对话", "对话记忆", "多模态"],
+  "contrib": "用 agent 生成、人工校对的超长多会话对话数据集，平均每段约 300 轮、9K token，最多 35 个会话。",
+  "problem": "已有长期开放域对话研究只评估不超过五个会话的上下文，长上下文 LLM 和 RAG 在超长对话里的效果不清楚。",
+  "idea": "机器加人工的流水线：基于 LLM 的 agent 按人设和时间事件图生成对话，能分享和回应图片；人工标注者检查长程一致性以及与事件图的对应。在此基础上设计问答、事件摘要和多模态对话生成三类评测。",
+  "result": "LLM 难以理解长对话，以及其中的长程时间和因果关系；长上下文 LLM 或 RAG 有帮助，但仍明显落后于人类。",
+  "caveat": "对话由 LLM 生成后经人工修订，不是真实用户对话，用它推断真实场景时要注意差异。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2024-02-27）",
+  "verified": true
+}

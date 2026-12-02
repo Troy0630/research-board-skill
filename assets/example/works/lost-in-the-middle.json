@@ -1,0 +1,21 @@
+{
+  "id": "lost-in-the-middle",
+  "name": "Lost in the Middle",
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "kind": "paper",
+  "date": "2023-07",
+  "org": null,
+  "venue": "TACL 2023",
+  "url": "https://arxiv.org/abs/2307.03172",
+  "track": "eval",
+  "tags": ["长上下文", "位置偏差", "多文档问答"],
+  "contrib": "发现相关信息在长上下文中间时模型表现明显变差，在开头或结尾时最好。",
+  "problem": "语言模型能接收长上下文，但它们能否用好其中的信息缺少研究。",
+  "idea": "在多文档问答和键值检索两个任务上，改变相关信息在输入中的位置，观察性能变化。",
+  "result": "相关信息在开头或结尾时表现往往最好，在长上下文中间时显著下降，显式支持长上下文的模型也是如此。",
+  "caveat": "摘要没有列出被测模型和具体降幅。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2023-07-06，备注写明被 TACL 2023 接收）",
+  "verified": true
+}

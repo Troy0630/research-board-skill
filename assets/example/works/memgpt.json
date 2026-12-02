@@ -1,0 +1,21 @@
+{
+  "id": "memgpt",
+  "name": "MemGPT",
+  "title": "MemGPT: Towards LLMs as Operating Systems",
+  "kind": "paper",
+  "date": "2023-10",
+  "org": null,
+  "venue": null,
+  "url": "https://arxiv.org/abs/2310.08560",
+  "track": "memory",
+  "tags": ["虚拟上下文", "分层记忆", "长对话"],
+  "contrib": "借鉴操作系统的分层内存，提出虚拟上下文管理，在有限上下文窗口里管理多层记忆。",
+  "problem": "有限的上下文窗口限制了 LLM 在长对话和文档分析等任务上的作用。",
+  "idea": "像操作系统在快慢存储之间搬运数据那样管理多个记忆层级，营造“大内存”的效果；用中断管理系统和用户之间的控制流。",
+  "result": "在两个场景评估：分析远超底层 LLM 上下文窗口的大文档；构建能在长期多轮交互中记住、反思并演进的多会话对话代理。",
+  "caveat": "摘要没有给出量化结果。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2023-10-12）",
+  "verified": true
+}

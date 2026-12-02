@@ -1,0 +1,15 @@
+{
+  "title": "研究看板",
+  "subtitle": "",
+  "tracks": [],
+  "kinds": {
+    "paper": "论文",
+    "benchmark": "基准",
+    "survey": "综述",
+    "system": "系统",
+    "product": "产品",
+    "report": "报告"
+  },
+  "stages": [],
+  "heatmap": {}
+}

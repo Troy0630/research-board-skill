@@ -1,0 +1,21 @@
+{
+  "id": "crag",
+  "name": "CRAG",
+  "title": "Corrective Retrieval Augmented Generation",
+  "kind": "paper",
+  "date": "2024-01",
+  "org": null,
+  "venue": null,
+  "url": "https://arxiv.org/abs/2401.15884",
+  "track": "retrieval",
+  "tags": ["检索纠错", "检索评估器", "网页搜索"],
+  "contrib": "用轻量检索评估器判断检索质量，按置信度触发不同检索动作，必要时用网页搜索补充。",
+  "problem": "RAG 高度依赖检索文档的相关性，检索出错时模型会怎样表现缺少保障。",
+  "idea": "轻量检索评估器给出检索结果整体质量的置信度，据此触发不同的检索动作；静态语料只能返回次优文档时，用大规模网页搜索扩充；再用先分解后重组的算法筛掉文档里的无关信息。方法即插即用，可以接到各种基于 RAG 的方法上。",
+  "result": "在覆盖短文本和长文本生成的四个数据集上，摘要称能显著提升基于 RAG 的方法。",
+  "caveat": "摘要没有给出数据集名和分数，也没有说明网页搜索带来的额外延迟和成本。",
+  "builds_on": ["rag"],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2024-01-29，读的是 v3 摘要）",
+  "verified": true
+}

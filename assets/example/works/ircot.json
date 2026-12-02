@@ -1,0 +1,21 @@
+{
+  "id": "ircot",
+  "name": "IRCoT",
+  "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+  "kind": "paper",
+  "date": "2022-12",
+  "org": null,
+  "venue": "ACL 2023",
+  "url": "https://arxiv.org/abs/2212.10509",
+  "track": "retrieval",
+  "tags": ["多步检索", "思维链", "多跳问答"],
+  "contrib": "让检索和思维链逐句交替：用已推出的步骤决定下一步检索什么，再用检索结果推进推理。",
+  "problem": "多步问答里该检索什么取决于已经推出的内容，只按问题检索一次的“检索再阅读”做法不够。",
+  "idea": "思维链每生成一步（一句），就用当前推理内容发起检索，把新检索到的文本加入上下文后继续推理，两者交替进行。",
+  "result": "配合 GPT3，在 HotpotQA、2WikiMultihopQA、MuSiQue、IIRC 四个数据集上检索最多提升 21 个点，下游问答最多提升 15 个点；分布外设置和 Flan-T5-large 等小模型上也有类似提升，且不需要额外训练。",
+  "caveat": "“最多提升”是各数据集里的最大值，摘要没有给平均提升。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "只读了 arXiv 摘要和元数据（v1 提交于 2022-12-20，备注写明 ACL'23 Camera Ready）",
+  "verified": true
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Board"
+  short_description: "把一个主题的调研整理成带思维导图、时间线和趋势页的研究看板网页"
+  default_prompt: "Use $research-board to survey a topic and publish it as an interactive research board."
