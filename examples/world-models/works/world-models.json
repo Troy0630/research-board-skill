@@ -1,0 +1,42 @@
+{
+  "id": "world-models",
+  "name": "World Models",
+  "title": "World Models",
+  "kind": "paper",
+  "date": "2018-03",
+  "org": "David Ha、Jürgen Schmidhuber",
+  "venue": null,
+  "url": "https://arxiv.org/abs/1803.10122",
+  "track": "control",
+  "tags": [
+    "latent-dynamics",
+    "unsupervised-learning",
+    "reinforcement-learning"
+  ],
+  "contrib": "把环境压缩成可生成的时空表征，并在“梦境”里训练策略。",
+  "problem": "如何从高维感知中学习环境动力学，让策略可以在模型内部规划和训练。",
+  "idea": "用生成模型学习环境的空间与时间表征，再把表征交给策略网络，甚至完全在世界模型生成的梦境中训练策略。",
+  "result": "摘要报告了从无标注环境经验中学习紧凑表征，并将梦境中训练的策略迁移回真实环境。",
+  "caveat": "奠基性工作，实验环境较窄，不能直接等同于大规模视频世界模型。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "依据 arXiv:1803.10122v4 摘要与元数据，未逐节核对正文实验表格。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "论文把世界模型定义为对环境进行压缩、生成和预测的模型，并把它作为策略学习的内部模拟器。",
+    "method": [
+      "无监督学习环境的空间与时间表征。",
+      "将世界模型特征作为策略输入。",
+      "在模型生成的梦境中训练策略，再迁移到真实环境。"
+    ],
+    "experiment": [
+      "摘要报告了在强化学习环境中用生成世界模型训练紧凑策略。",
+      "论文明确展示了从梦境到真实环境的策略迁移。"
+    ],
+    "limits": [
+      "摘要没有给出跨环境泛化的统一评测。",
+      "后续工作通常需要更强的动作条件建模与更大规模数据。"
+    ]
+  }
+}

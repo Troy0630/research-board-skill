@@ -1,0 +1,39 @@
+{
+  "id": "alphaevolve",
+  "name": "AlphaEvolve",
+  "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "kind": "system",
+  "date": "2025-05",
+  "org": "Google DeepMind",
+  "venue": "Google DeepMind 技术报告",
+  "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/",
+  "track": "rd",
+  "tags": [
+    "算法搜索",
+    "训练基础设施",
+    "执行验证"
+  ],
+  "contrib": "让 Gemini 提出程序修改并自动实测，找到能缩短 Gemini 自身训练时间的矩阵分块策略。",
+  "problem": "同一个矩阵乘内核会遇到许多输入形状。在 TPU 上选择高效的分块大小，既需要硬件经验，也常随输入变化而反复调优。",
+  "idea": "人类提供起始程序和评测方法。Gemini Flash 与 Pro 生成程序候选，执行器按真实 TPU 耗时评分。演化搜索保留较好的代码，供下一轮修改与组合。",
+  "result": "在 Gemini 训练用矩阵乘内核上，相对既有专家分块启发式，作者报告平均内核加速 23%，对应 Gemini 总训练时间缩短 1%。该策略已部署到生产。",
+  "caveat": "工程收益来自训练基础设施。论文测量了内核运行时间与整次训练用时；要检验产生这些优化的模型是否因此更会做下一轮研发，还需要后继模型的实验。",
+  "builds_on": [],
+  "source": "fulltext",
+  "source_note": "首发据 2025-05-14 官方公告及当天链接的白皮书。arXiv v1 为 2025-06-16。复核白皮书第 1 节表 1、第 2 节、第 3.3.2 节和图 7。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "AlphaEvolve 的研究对象包括更快的程序和更好的数学构造。训练栈实例使工程层面的反馈可以落到一个可衡量的结果：提出修改的模型系列，此后可以用更少时间训练。",
+    "method": [
+      "代码池保留已被评价的候选，生成模型利用父候选和反馈提出下一批修改。",
+      "针对矩阵乘，优化分块策略，并保持底层数学操作不变。真实内核用户的输入形状一半用于搜索，另一半用于评估泛化。"
+    ],
+    "experiment": [
+      "矩阵乘分块实验使用真实 TPU 运行时间评分。相对专家启发式，作者报告 23% 的内核平均加速，折合 Gemini 总训练时间缩短 1%。"
+    ],
+    "limits": [
+      "计算任务须有可信的自动评测。不同输入形状上表现改善和模型自身算法研究能力提升，需要不同的测量。"
+    ]
+  }
+}

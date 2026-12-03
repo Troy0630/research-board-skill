@@ -1,0 +1,42 @@
+{
+  "id": "marble",
+  "name": "Marble",
+  "title": "Marble: A Multimodal World Model",
+  "kind": "product",
+  "date": "2025-11",
+  "org": "World Labs",
+  "venue": null,
+  "url": "https://worldlabs.ai/blog/marble-world-model",
+  "track": "spatial",
+  "tags": [
+    "multimodal-3d",
+    "world-reconstruction",
+    "world-editing"
+  ],
+  "contrib": "把文本、图像、多图和视频输入提升为可编辑的 3D 世界。",
+  "problem": "空间智能需要一个能从多模态输入重建、生成并编辑世界的模型。",
+  "idea": "用多模态输入构建 3D 世界，支持从单图或文本生成、多图和视频重建，以及 2D/3D 交互编辑。",
+  "result": "官方称可从单张图像或短文本提示生成完整 3D 世界，也可用多图或短视频增强真实空间重建。",
+  "caveat": "公开页面没有统一的重建误差或长期动力学 benchmark。",
+  "builds_on": [],
+  "source": "official",
+  "source_note": "依据 World Labs 2025-11-12 官方发布页，读取模型定位、输入类型、重建和编辑能力。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "Marble 代表世界模型路线从生成可玩环境扩展到多模态空间建模和创作工作流。",
+    "method": [
+      "从文本、单图、多图或短视频输入生成世界。",
+      "利用多视角信息减少未观测区域的想象。",
+      "支持局部编辑、对象替换、风格变化和大范围重构。"
+    ],
+    "experiment": [
+      "官方展示单图、文本、多图和视频到 3D 世界的路径。",
+      "官方说明多图可提供更精确的视角约束。"
+    ],
+    "limits": [
+      "公开页面以产品能力展示为主。",
+      "未见统一的几何误差、物理一致性或机器人控制指标。"
+    ]
+  }
+}

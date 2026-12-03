@@ -1,0 +1,44 @@
+{
+  "id": "hgm",
+  "name": "Huxley–Gödel Machine",
+  "title": "Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal Self-Improving Machine",
+  "kind": "paper",
+  "date": "2025-10",
+  "org": "King Abdullah University of Science and Technology",
+  "venue": "ICLR 2026",
+  "url": "https://arxiv.org/abs/2510.21614",
+  "track": "meta",
+  "tags": [
+    "后代质量",
+    "分支搜索",
+    "固定预算",
+    "对照实验"
+  ],
+  "contrib": "用一个分支能产生怎样的后代来选父代，直接测当前得分与后代潜力的偏差。",
+  "problem": "父代本身做题强，是否意味着它能制造更好的后代？据此给搜索树分配预算是否可靠？",
+  "idea": "记录谱系，用已经测过的后代成绩估计一个分支的后续收益。事后用分支里实际获得的最佳后代表现检查估计，计算时排除直接泄露目标的节点。",
+  "result": "在 SWE-Verified-60 的搜索树中，选亲指标与实测后代潜力的加权 Pearson 相关系数分别为 DGM 0.285、SICA 0.444、HGM 0.778。同一起点、上限 800 次任务评测时，HGM 所选代理在该子集得分 56.7%，DGM 为 53.3%。",
+  "caveat": "潜力是有限搜索树中的后代最佳表现，相关系数也受访问次数加权影响。选亲规则由研究者设计；改进父代选择与代理自主发明更强选亲算法是不同问题。",
+  "builds_on": [
+    "sica",
+    "dgm"
+  ],
+  "source": "fulltext",
+  "source_note": "核对 arXiv v1（2025-10-24）、v3 首页、§3.1–3.3、§4.1–4.2 表 1–2 与附录 D。会议目录为 ICLR 2026。表 1 的加权列用于主结果，未混用行文中的未加权值。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "当前分数只反映这个智能体自己做题的表现。对于会继续衍生新智能体的父代，搜索者还关心它可能引出的最好后代。",
+    "method": [
+      "从已经展开的每棵分支回算实际后代潜力，对照三种方法可用的在线指标。",
+      "另用同一初始脚手架、基础模型与最大任务评测预算，比较三种搜索策略最终选择的代理。"
+    ],
+    "experiment": [
+      "SWE-Verified-60 的未加权相关分别为 DGM 0.406、SICA 0.444、HGM 0.512。HGM 的优势随加权方法改变。",
+      "预算匹配的 SWE-Verified-60 试验中，SICA 得 50.0%，因连续执行错误未耗完预算。"
+    ],
+    "limits": [
+      "作者的理论最优性结果要求重复试验、给定预算等假设，并依赖真实后代潜力的预言器。实际算法只有估计值。"
+    ]
+  }
+}

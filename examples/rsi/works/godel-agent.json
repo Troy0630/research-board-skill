@@ -1,0 +1,42 @@
+{
+  "id": "godel-agent",
+  "name": "Gödel Agent",
+  "title": "Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement",
+  "kind": "paper",
+  "date": "2024-10",
+  "org": "Peking University、University of California, Santa Barbara、University of Arizona",
+  "venue": "ACL 2025",
+  "url": "https://arxiv.org/abs/2410.04444",
+  "track": "agent",
+  "tags": [
+    "智能体脚手架",
+    "自身逻辑",
+    "主动评估",
+    "对照实验"
+  ],
+  "contrib": "允许智能体在运行时改写自己的策略和下一轮决策逻辑。",
+  "problem": "固定的搜索算法会限制智能体可以改变哪些组件。如果下一次运行直接采用上一轮改过的逻辑，任务表现会怎样变化？",
+  "idea": "由智能体检查当前策略与决策组件、调用任务反馈、更新代码。修改后的逻辑接手下一次迭代。以固定外层的 Meta Agent Search 为主要比较对象。",
+  "result": "从思维链起步，每个任务运行 6 个独立优化过程，每过程最多 30 轮。在限制用 GPT-3.5 闭卷答题的 Gödel-base 设置，MGSM 测试准确率为 64.2%，Meta Agent Search 为 53.4%，相差 10.8 个百分点。",
+  "caveat": "不限制工具的版本会主动调用更强模型。闭卷版本的结果较便于比较，但任务得分仍不足以单独估计改进逻辑对后代的贡献。",
+  "builds_on": [
+    "adas"
+  ],
+  "source": "fulltext",
+  "source_note": "核对 arXiv v1（2024-10-06）、v4 首页与 §§3–6、主结果表；ACL 主会据论文著录。原文将 Meta Agent Search 明列为 main comparison point，并单列不限制外部模型的实验。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "一个通用设计器可以为每个任务写新策略。这里进一步让系统自己决定何时获取反馈、何时修改以及下一轮怎样行动。",
+    "method": [
+      "每项任务从相同类型的初始思维链策略出发，优化阶段使用验证反馈，选出的系统在测试集上运行。",
+      "实验区分闭卷 GPT-3.5 和不限制调用模型两种条件。"
+    ],
+    "experiment": [
+      "任务包括阅读理解 DROP、多语数学 MGSM、MMLU 与 GPQA。闭卷结果的提升幅度以 MGSM 最明显，GPQA 为 34.9% 对 34.6%。"
+    ],
+    "limits": [
+      "开放配置的部分收益来自调用更强的模型。论文没有用跨域组件置换实验独立识别元改进能力。"
+    ]
+  }
+}

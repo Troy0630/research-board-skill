@@ -1,0 +1,45 @@
+{
+  "id": "dreamerv3",
+  "name": "DreamerV3",
+  "title": "Mastering Diverse Domains through World Models",
+  "kind": "paper",
+  "date": "2023-01",
+  "org": "Google DeepMind",
+  "venue": null,
+  "url": "https://arxiv.org/abs/2301.04104",
+  "track": "control",
+  "tags": [
+    "generalist-rl",
+    "latent-imagination",
+    "scaling"
+  ],
+  "contrib": "用单套配置跨 150 多个任务稳定训练世界模型智能体。",
+  "problem": "如何减少为每个新领域手工调参与试错。",
+  "idea": "在 Dreamer 系列潜空间想象框架上加入归一化、平衡和变换等稳健性技术，使用固定超参数跨域训练。",
+  "result": "论文摘要报告在 150 多个任务上用单套配置超过专用方法，并从零开始在 Minecraft 中挖到钻石。",
+  "caveat": "跨论文数字不可直接横比。",
+  "builds_on": [
+    "dream-to-control"
+  ],
+  "source": "abstract",
+  "source_note": "依据 arXiv:2301.04104v2 摘要、提交历史与作者项目页，未逐节核对正文全部表格。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "DreamerV3 试图把世界模型控制从单任务技巧推进为跨领域算法。",
+    "method": [
+      "从像素学习环境模型并在潜空间中想象未来。",
+      "用归一化、平衡和变换提升跨域稳定性。",
+      "固定超参数处理多种任务和数据预算。"
+    ],
+    "experiment": [
+      "覆盖 150 多个任务。",
+      "没有人类数据或课程时从零开始收集 Minecraft 钻石。",
+      "作者项目页记录首次获得钻石约需 3000 万环境步、17 天游戏时间。"
+    ],
+    "limits": [
+      "任务集合仍由论文和 benchmark 选择决定。",
+      "摘要没有证明对现实世界持续控制的同等泛化。"
+    ]
+  }
+}

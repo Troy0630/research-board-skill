@@ -1,0 +1,44 @@
+{
+  "id": "sica",
+  "name": "SICA",
+  "title": "A Self-Improving Coding Agent",
+  "kind": "paper",
+  "date": "2025-04",
+  "org": "University of Bristol、iGent AI",
+  "venue": "ICLR 2025 SSI-FM Workshop",
+  "url": "https://arxiv.org/abs/2504.15228",
+  "track": "agent",
+  "tags": [
+    "智能体脚手架",
+    "固定模型",
+    "自改代码",
+    "评测过拟合",
+    "后继接任"
+  ],
+  "contrib": "让解决软件任务的智能体也负责修改自身代码，并把新工具带入后续轮次。",
+  "problem": "如果写代码本身也是目标任务，同一个编程智能体能否用它的编码能力改进自己的工作方式？",
+  "idea": "比较已归档版本的效用，由当时的最佳版本查看历史记录、改写自身所在的 Python 代码库，并运行新一轮任务。",
+  "result": "论文称从 SWE-bench Verified 随机抽取固定 50 题。表 1 报告的子集得分从初始 17% 到第 14 轮峰值 53%，第 15 轮为 51%。多数子智能体用 Claude 3.5 Sonnet v2，推理子智能体用 o3-mini。",
+  "caveat": "同一子集反复参与搜索。论文只给每轮汇总得分，缺少可核对实际分母的逐题记录。主实验 15 轮 API 成本约 7,000 美元。",
+  "builds_on": [
+    "adas"
+  ],
+  "source": "fulltext",
+  "source_note": "作者代码库的 CITATION.cff 将 0.0.1 版发布时间记为 2025-04-12，arXiv v1 为 2025-04-21。另核 ICLR 2025 SSI-FM 工作坊录用目录和 v2 §1–2、算法 1、§4 表 1、§5.1。公开代码对 SWE-bench 单题按 0 或 1 计分。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "ADAS 用不同程序承担任务执行和设计。SICA 以此为直接对照，把两种职责交给同一个编程智能体。",
+    "method": [
+      "效用同时考虑正确性、费用和耗时，选出的版本可查看先前版本的记录。",
+      "新智能体的修改包括细粒度的文件编辑和符号导航。这些工具也可以被后续负责修改系统的智能体使用。"
+    ],
+    "experiment": [
+      "在同一主实验中，LiveCodeBench 固定随机 50 题的成绩从第 0 轮 65% 变为第 15 轮 71%。",
+      "作者另在 AIME 与 GPQA 上观察到较小的收益，部分题目直接交由固定推理模型完成。"
+    ],
+    "limits": [
+      "迭代间存在明显波动，作者也指出持续提出有价值的新修改很困难。主实验缺少同等预算下冻结改进器的独立对照。"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "selfimprove-bench",
+  "name": "SelfImprove-Bench",
+  "title": "SelfImprove-Bench: Evaluating Generalization in Self-Improving Agents",
+  "kind": "benchmark",
+  "date": "2026-11",
+  "org": "上海交通大学、Theseus Labs、Humanlaya、上海人工智能实验室",
+  "venue": "arXiv 预印本",
+  "url": "https://arxiv.org/abs/2611.02797",
+  "track": "measure",
+  "tags": [
+    "跨任务迁移",
+    "改进器对照",
+    "游戏",
+    "轨迹审计"
+  ],
+  "contrib": "用六个游戏检验自我改进能迁移多远，并逐项检查代理究竟改了什么。",
+  "problem": "智能体从一个任务中学到的策略，能否迁移到新实例、更高难度、其它游戏和其它类型能力？",
+  "idea": "围绕探索、规划和推理构造六个可控游戏，将评测从旧题重放扩展到跨能力迁移。对 ACE、AHE 和 HyperAgents 的产物另做语义标注，区分提示、执行脚手架与改进器。",
+  "result": "在同难度留出实例上，18 个方法与游戏组合中有 16 个获得正增益。HyperAgents 的八个跨能力迁移方向有五个为正。主实验最终快照保留的 915 条改进意见中，87.9% 作用于提示与记忆，12.1% 作用于执行脚手架，没有意见被标为改动改进器。",
+  "caveat": "915 是模型拆分并标注的改进意见，不能当作代码提交数。单独的 HyperDSH 探索实验明确允许并鼓励改进器演化，在一个游戏上观察到改进器变更和得分优势。",
+  "builds_on": [
+    "hyperagents"
+  ],
+  "source": "fulltext",
+  "source_note": "复核 arXiv v1（2026-11-02）署名、§3.3–3.4、§4.1–4.4、表 2–6 和附录 A。正增益指作者定义的 HCI 大于零，不等于显著优于初始方案。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "在熟悉的游戏中积累经验，与把改进策略用在新能力上，需要不同的测试。用可生成游戏可以分别改变实例、难度、游戏和能力类别。",
+    "method": [
+      "用 G0 测旧实例保持情况，G1 和 G2 分别换实例和难度，G3 和 G4 再换游戏与能力类别。",
+      "GPT-5.6 Sol 拆分与标注保留下来的改进意见。另用相同的 DeepSeek 执行脚手架比较能演化和被冻结的改进器。"
+    ],
+    "experiment": [
+      "在主实验，8/18 个组合重放旧任务时得分较历史水平下降。迁移还与方向有关，从 Hero 到 Sweepmine 的结果优于反向迁移。",
+      "在独立探索实验的 Combat 中等难度留出集，HyperDSH 的 DeepSeek 变体得分 1.326，冻结其改进器得 1.207。分数按游戏自身尺度计算。"
+    ],
+    "limits": [
+      "主实验限制在六个游戏。单游戏的冻结对照未建立跨任务、跨多代的稳定改进器优势，标注结果也取决于概念拆分与分类。"
+    ]
+  }
+}

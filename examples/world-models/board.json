@@ -1,0 +1,66 @@
+{
+  "title": "世界模型研究看板",
+  "subtitle": "从潜空间梦境到可交互、可编辑、可用于规划的世界模拟器",
+  "tracks": [
+    {
+      "key": "control",
+      "name": "策略学习",
+      "color": "#2a8fa8"
+    },
+    {
+      "key": "interactive",
+      "name": "交互环境",
+      "color": "#2e9e5b"
+    },
+    {
+      "key": "robot",
+      "name": "机器人规划",
+      "color": "#c98a14"
+    },
+    {
+      "key": "driving",
+      "name": "驾驶仿真",
+      "color": "#c0392b"
+    },
+    {
+      "key": "spatial",
+      "name": "三维场景",
+      "color": "#7a5ea8"
+    }
+  ],
+  "kinds": {
+    "paper": "论文",
+    "benchmark": "基准",
+    "survey": "综述",
+    "system": "系统",
+    "product": "产品",
+    "report": "报告"
+  },
+  "stages": [
+    {
+      "name": "潜空间与模型控制",
+      "from": "2018-03",
+      "to": "2023-12",
+      "color": "#e9f4f4",
+      "note": "学习环境表征并在模型中想象行为"
+    },
+    {
+      "name": "生成交互环境",
+      "from": "2024-01",
+      "to": "2025-05",
+      "color": "#edf7ed",
+      "note": "从视频生成可玩、可控的环境"
+    },
+    {
+      "name": "规划与空间智能",
+      "from": "2025-06",
+      "to": null,
+      "color": "#f8f0e8",
+      "note": "连接机器人、驾驶和 3D 世界建模"
+    }
+  ],
+  "heatmap": {
+    "from": 2018,
+    "unit": "year"
+  }
+}

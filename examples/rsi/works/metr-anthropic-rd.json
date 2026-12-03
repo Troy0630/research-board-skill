@@ -1,0 +1,40 @@
+{
+  "id": "metr-anthropic-rd",
+  "name": "METR 实验室研发评估",
+  "title": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+  "kind": "report",
+  "date": "2026-11",
+  "org": "METR",
+  "venue": "METR 研究报告",
+  "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+  "track": "measure",
+  "tags": [
+    "研发能力",
+    "机构观察",
+    "人机协作",
+    "邻近证据"
+  ],
+  "contrib": "用实验室内部模型快照、基准和访谈，估计人机协作研发周期中的能力增速。",
+  "problem": "前沿实验室把模型投入研发后，新模型在可量化任务上的进展相比历史怎样？有多少进展能归因于研究人员使用 AI？",
+  "idea": "METR 获准检查 Anthropic 的部分内部模型与研发资料，拟合基准综合指标 AECI 的分段增长趋势，并结合访谈、问卷和其它记录讨论归因。",
+  "result": "按主分析，2025 年 10 月后 Anthropic 模型 AECI 的增长斜率约为该时间点以前的 1.9 倍（95% 置信区间 1.5–2.8 倍）。接受访谈的团队称，当时的研发提速主要来自研究人员使用 AI 辅助。",
+  "caveat": "1.9 倍是观察到的基准增长率。AI 的因果贡献仍受其它组织与研发变化干扰，部分关键材料经 Anthropic 删节，且换拟合函数得到 1.1–2.9 倍的点估计。",
+  "builds_on": [],
+  "source": "official",
+  "source_note": "复查 METR 2026-11-05 报告的日期、执行摘要、Pace of capabilities progress、Attribution to AI、Assessment process 以及 AECI 附录拟合敏感性。数据对象为 Anthropic，报告作者机构为 METR。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "模型参与研究的经济反馈会同时包含人的实验选择、工程组织与算力分配。真实机构的纵向资料能补充沙箱结果。",
+    "method": [
+      "在内部快照上估计不同基准的难度，按照同一综合分数比较不同时期的斜率。",
+      "用定量指标、访谈和调查交叉检查 AI 的角色，并考察训练算力及其它可能解释。"
+    ],
+    "experiment": [
+      "AECI 的主链接函数为 logistic。换用不同的链接函数后，估计的加速倍率点值分布在 1.1–2.9 之间。"
+    ],
+    "limits": [
+      "单一机构和历史比较很难从同期变化中分离 AI 的因果作用。内部材料并未全部公开；对可验证基准的结论也难直接推广到开放式科研。"
+    ]
+  }
+}

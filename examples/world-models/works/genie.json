@@ -1,0 +1,43 @@
+{
+  "id": "genie",
+  "name": "Genie",
+  "title": "Genie: Generative Interactive Environments",
+  "kind": "paper",
+  "date": "2024-02",
+  "org": "Google DeepMind",
+  "venue": null,
+  "url": "https://arxiv.org/abs/2402.15391",
+  "track": "interactive",
+  "tags": [
+    "video-pretraining",
+    "latent-action",
+    "interactive-worlds"
+  ],
+  "contrib": "从无动作标注的互联网视频学习可交互的潜在动作空间。",
+  "problem": "如何仅凭无标注视频生成可被人或智能体逐帧控制的虚拟环境。",
+  "idea": "组合时空视频 tokenizer、自回归动力学模型和潜在动作模型，从互联网视频学习动作可控的生成环境。",
+  "result": "11B 参数模型可由文本、合成图像、照片或草图提示生成可交互世界，并支持逐帧动作。",
+  "caveat": "潜在动作不一定对应真实世界动作语义。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "依据 arXiv:2402.15391v1 摘要与元数据，未逐节核对正文实验表格。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "Genie 将世界模型从强化学习中的窄领域动力学推进到由大规模视频预训练的交互环境生成。",
+    "method": [
+      "时空视频 tokenizer 压缩观测。",
+      "自回归动力学模型预测后续观测。",
+      "潜在动作模型在没有真实动作标签时学习可控行为。"
+    ],
+    "experiment": [
+      "模型规模为 11B 参数。",
+      "输入可为文本、合成图像、照片或草图。",
+      "支持逐帧在生成环境中执行动作。"
+    ],
+    "limits": [
+      "潜在动作不一定对应真实世界动作语义。",
+      "摘要未给出统一的长期一致性指标。"
+    ]
+  }
+}

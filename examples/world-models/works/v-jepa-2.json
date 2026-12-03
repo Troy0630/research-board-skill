@@ -1,0 +1,43 @@
+{
+  "id": "v-jepa-2",
+  "name": "V-JEPA 2",
+  "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+  "kind": "paper",
+  "date": "2025-06",
+  "org": "Meta、FAIR",
+  "venue": null,
+  "url": "https://arxiv.org/abs/2506.09985",
+  "track": "robot",
+  "tags": [
+    "self-supervised",
+    "robot-planning",
+    "video-prediction"
+  ],
+  "contrib": "用互联网视频预训练世界表征，再用少量机器人视频支持零样本规划。",
+  "problem": "如何从观察中学习世界表征，并转化为物理世界的动作预测与机器人规划。",
+  "idea": "用超过 100 万小时互联网视频和图像做自监督预训练，再用少于 62 小时 Droid 机器人视频训练潜在动作条件世界模型。",
+  "result": "Something-Something v2 top-1 77.3、Epic-Kitchens-100 recall@5 39.7，并在两个实验室的 Franka 机械臂上零样本完成抓取和放置。",
+  "caveat": "机器人规划阶段依赖少量机器人视频和特定硬件设置。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "依据 arXiv:2506.09985v1 摘要与提交元数据，未逐节核对正文实验表格。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "V-JEPA 2 把视频世界模型与机器人动作规划连接起来。",
+    "method": [
+      "在超过 100 万小时互联网视频和图像上进行动作无关自监督预训练。",
+      "用少于 62 小时 Droid 机器人视频训练 V-JEPA 2-AC。",
+      "使用图像目标进行潜在动作规划。"
+    ],
+    "experiment": [
+      "Something-Something v2 top-1 为 77.3。",
+      "Epic-Kitchens-100 recall@5 为 39.7。",
+      "在两个实验室的 Franka 机械臂上零样本完成抓取和放置。"
+    ],
+    "limits": [
+      "机器人后训练仍使用了少量机器人视频。",
+      "摘要没有说明更长时程任务和更多机器人平台上的稳定性。"
+    ]
+  }
+}

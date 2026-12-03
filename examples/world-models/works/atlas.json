@@ -1,0 +1,45 @@
+{
+  "id": "atlas",
+  "name": "Atlas",
+  "title": "Atlas: A World Model for Spatial Intelligence",
+  "kind": "product",
+  "date": "2026-09",
+  "org": "World Labs",
+  "venue": null,
+  "url": "https://worldlabs.ai/blog/atlas",
+  "track": "spatial",
+  "tags": [
+    "omni-model",
+    "3d-reconstruction",
+    "simulation"
+  ],
+  "contrib": "把文本、图像、视频和 3D 统一进共享空间上下文，生成和模拟世界。",
+  "problem": "如何在同一模型中统一世界生成、重建、新视角合成和时空模拟。",
+  "idea": "从零预训练多模态自回归扩散 Transformer，把多模态输入放入共享空间上下文，并根据相机位置继续生成。",
+  "result": "官方称可从少量图像重建世界、生成任意相机视角，并输出点云或 3D Gaussian splats；页面展示用少量输入图生成 1 分钟、1440p 视频。",
+  "caveat": "未观测区域可能依赖模型想象，公开页面未提供独立复现实验。",
+  "builds_on": [
+    "marble"
+  ],
+  "source": "official",
+  "source_note": "依据 World Labs 2026-09-01 官方发布页，读取模型架构、重建、相机控制、3D 输出和模拟段落。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "Atlas 把空间智能中的生成、重建和模拟放入同一个多模态世界模型框架。",
+    "method": [
+      "原生处理文本、图像、视频和 3D。",
+      "用共享空间上下文保持视角和时间演化的一致性。",
+      "支持点云、3D Gaussian splats 和相机路径生成。"
+    ],
+    "experiment": [
+      "官方展示从一到多张输入图像生成新视角。",
+      "官方页面展示使用少量参考图生成 1 分钟、1440p 视频。",
+      "官方称两到三张图通常可以得到较忠实的重建，更多图像可减少想象。"
+    ],
+    "limits": [
+      "未观测区域可能被模型补全而非忠实重建。",
+      "官方页面未给出独立 benchmark 或统一误差口径。"
+    ]
+  }
+}

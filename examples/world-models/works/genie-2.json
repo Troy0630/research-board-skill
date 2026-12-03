@@ -1,0 +1,44 @@
+{
+  "id": "genie-2",
+  "name": "Genie 2",
+  "title": "Genie 2: A large-scale foundation world model",
+  "kind": "system",
+  "date": "2024-12",
+  "org": "Google DeepMind",
+  "venue": null,
+  "url": "https://deepmind.google/blog/genie-2-a-large-scale-foundation-world-model/",
+  "track": "interactive",
+  "tags": [
+    "3d-worlds",
+    "action-control",
+    "embodied-agents"
+  ],
+  "contrib": "从单张提示图生成可玩、可控的 3D 环境。",
+  "problem": "具身智能体训练受限于高质量、多样化、可交互环境不足。",
+  "idea": "以单张提示图为起点，根据键盘或鼠标动作逐步模拟下一帧观测。",
+  "result": "官方称世界通常可保持一致约 1 分钟，示例多数为 10–20 秒。",
+  "caveat": "官方披露以演示为主，持续时间和一致性随场景、动作与提示变化。",
+  "builds_on": [
+    "genie"
+  ],
+  "source": "official",
+  "source_note": "依据 Google DeepMind 官方发布页，读取日期、摘要、能力和限制段落。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "Genie 2 面向具身智能体，解决可用于训练和评测的交互环境不足。",
+    "method": [
+      "从单张提示图生成可玩 3D 环境。",
+      "对键盘、鼠标动作生成下一步观测。",
+      "模拟物体交互、角色动画、物理和其他智能体行为。"
+    ],
+    "experiment": [
+      "官方示例覆盖机器人、城市、自然和虚构场景。",
+      "官方称多数示例持续 10–20 秒，最长可保持一致约 1 分钟。"
+    ],
+    "limits": [
+      "官方页面没有给出统一 benchmark 分数。",
+      "长期一致性仍是演示边界。"
+    ]
+  }
+}

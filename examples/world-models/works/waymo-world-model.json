@@ -1,0 +1,44 @@
+{
+  "id": "waymo-world-model",
+  "name": "Waymo World Model",
+  "title": "The Waymo World Model: A New Frontier For Autonomous Driving Simulation",
+  "kind": "system",
+  "date": "2026-02",
+  "org": "Waymo、Google DeepMind",
+  "venue": null,
+  "url": "https://waymo.com/blog/2026/02/the-waymo-world-model-a-new-frontier-for-autonomous-driving-simulation/",
+  "track": "driving",
+  "tags": [
+    "autonomous-driving",
+    "multi-sensor",
+    "counterfactual-simulation"
+  ],
+  "contrib": "把通用世界知识适配为可控的摄像头与激光雷达驾驶仿真。",
+  "problem": "自动驾驶需要规模化覆盖罕见长尾事件，并让仿真服从驾驶动作、场景布局和语言条件。",
+  "idea": "基于 Genie 3 做驾驶域后训练，把视频世界知识转成摄像头和激光雷达的多传感器输出。",
+  "result": "官方称可生成摄像头和 lidar 数据，模拟龙卷风、逆行车辆等罕见事件。",
+  "caveat": "不能据此推导真实道路安全收益。",
+  "builds_on": [
+    "genie-3"
+  ],
+  "source": "official",
+  "source_note": "依据 Waymo 2026-02-06 官方发布页，读取架构来源、传感器输出、控制机制和案例段落。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "Waymo 将世界模型从通用交互环境推进到自动驾驶的长尾场景和多传感器仿真。",
+    "method": [
+      "基于 Genie 3 并进行驾驶域后训练。",
+      "生成摄像头和 lidar 数据。",
+      "用驾驶动作、场景布局和语言控制反事实场景。"
+    ],
+    "experiment": [
+      "官方案例包含逆行车辆、龙卷风、雪天等长尾场景。",
+      "官方称可把普通相机或行车视频转成多模态仿真。"
+    ],
+    "limits": [
+      "官方页面没有报告与真实道路事故率或驾驶策略收益直接对应的独立评估。",
+      "生成仿真与现实传感器分布之间仍需持续验证。"
+    ]
+  }
+}

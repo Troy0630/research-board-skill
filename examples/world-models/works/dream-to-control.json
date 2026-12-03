@@ -1,0 +1,42 @@
+{
+  "id": "dream-to-control",
+  "name": "Dreamer",
+  "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+  "kind": "paper",
+  "date": "2019-12",
+  "org": "Danijar Hafner、Google Brain",
+  "venue": null,
+  "url": "https://arxiv.org/abs/1912.01603",
+  "track": "control",
+  "tags": [
+    "latent-imagination",
+    "model-based-rl",
+    "sample-efficiency"
+  ],
+  "contrib": "在学习到的潜空间里用解析梯度优化长时程行为。",
+  "problem": "如何让世界模型真正承担控制学习，而不是只做环境重建。",
+  "idea": "学习紧凑潜状态世界模型，在潜空间中想象未来轨迹，并把价值梯度反传到策略。",
+  "result": "摘要报告在 20 个视觉控制任务上超过当时对比方法，兼顾数据效率、计算时间和最终性能。",
+  "caveat": "结果来自视觉控制基准，不能直接代表开放世界或现实机器人效果。",
+  "builds_on": [],
+  "source": "abstract",
+  "source_note": "依据 arXiv:1912.01603 摘要与元数据，未逐节核对正文实验表格。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "Dreamer 将世界模型和策略优化紧密结合，目标是让控制器在潜空间内学习。",
+    "method": [
+      "从高维图像学习潜在动力学模型。",
+      "在潜空间中展开想象轨迹。",
+      "将学到的状态价值梯度传回行为策略。"
+    ],
+    "experiment": [
+      "摘要报告 20 个视觉控制任务上的对比结果。",
+      "论文强调数据效率、计算时间和最终性能同时提升。"
+    ],
+    "limits": [
+      "潜空间预测误差会限制长时程规划。",
+      "实验重点仍是标准视觉控制任务。"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "elite",
+  "name": "ELITE",
+  "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
+  "kind": "paper",
+  "date": "2026-11",
+  "org": "Jilin University、King Abdullah University of Science and Technology",
+  "venue": "arXiv 预印本",
+  "url": "https://arxiv.org/abs/2611.21056",
+  "track": "agent",
+  "tags": [
+    "智能体脚手架",
+    "跨基准迁移",
+    "自改代码",
+    "对照实验"
+  ],
+  "contrib": "不看下游得分，靠比较和合并候选改动来决定新版本，再事后评测。",
+  "problem": "逐个运行候选代理代价大，且会让搜索反复针对同一批题。如果只分析实现与改动的互补性，还能找到改进吗？",
+  "idea": "从同一父代独立产生多个修改版本，分析并合并可共存的设计，经过结构和基本运行检查后收下新版本。演化完成后冻结系统，在目标与迁移子集上分别测量。",
+  "result": "DeepSeek-V4-Flash、三次独立演化的平均值：固定 60 题 SWE-bench Pro 子集的成功率由初始 60.0% 到 85.6%。冻结后在 SWE-bench Verified 和 Polyglot 子集分别为 73.3%、69.3%，两者的初始值均为 64.0%。",
+  "caveat": "“免评测”特指选下一代时零下游任务运行，仍有确定性的代码与运行检查。主结果来自小子集；Qwen 上两种基线各只有一次完整运行。",
+  "builds_on": [
+    "dgm",
+    "hgm"
+  ],
+  "source": "fulltext",
+  "source_note": "核对 arXiv v1（2026-11-16）、署名单位、§§4–5.4、表 1–4 与附录 A.4–A.5。表 1 区分了三个 DeepSeek 重复和 Qwen 的不等重复次数。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "反复按下游任务挑选后代会消耗大量测评预算，且可能鼓励适配这批题。ELITE 测试能否把下游测评分离到演化之后。",
+    "method": [
+      "先让多个候选分别实现改动，再由模型检查代码，组合互补的部分。通过基本有效性检查后才能成为下一代。",
+      "DGM、HGM 与 ELITE 使用相同起始脚手架和各自比较组相同的模型。两种基线能读取 SWE-bench Pro 子集上的任务反馈。"
+    ],
+    "experiment": [
+      "DeepSeek 上，DGM 与 HGM 在 Pro 子集为 86.7% 和 88.3%，均略高于 ELITE。",
+      "迁移到 Verified 子集，DGM 与 HGM 为 63.3% 和 65.3%，均低于该实验下 ELITE 的 73.3%。"
+    ],
+    "limits": [
+      "准入检查保证候选能够运行，不能保证任务性能单调增加。该对照改变了生成与筛选方式，不能据此单独估计改进器自我修改的贡献。"
+    ]
+  }
+}

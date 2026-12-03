@@ -1,0 +1,44 @@
+{
+  "id": "genie-3",
+  "name": "Genie 3",
+  "title": "Genie 3: A new frontier for world models",
+  "kind": "system",
+  "date": "2025-08",
+  "org": "Google DeepMind",
+  "venue": null,
+  "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/",
+  "track": "interactive",
+  "tags": [
+    "real-time",
+    "3d-worlds",
+    "long-horizon-consistency"
+  ],
+  "contrib": "把基础世界模型推进到可实时导航的 720p 交互环境。",
+  "problem": "生成世界需要同时满足可交互、实时响应和较长时间的一致性。",
+  "idea": "从文本提示生成动态世界，让人或智能体实时导航，并建模物理属性、自然生态和可提示事件。",
+  "result": "官方称可在 720p、24 FPS 下实时生成动态世界，并保持几分钟的一致性。",
+  "caveat": "官方仍列出动作空间、真实世界精确性和长时间一致性的限制。",
+  "builds_on": [
+    "genie-2"
+  ],
+  "source": "official",
+  "source_note": "依据 Google DeepMind 2025-08-05 官方发布页，读取能力、比较表、限制和后续方向段落。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "Genie 3 继续沿着 Genie 1、Genie 2 和视频生成模型走向实时世界模拟。",
+    "method": [
+      "从文本提示生成可导航的动态环境。",
+      "保持空间、物体和事件的一致性。",
+      "通过动作和提示事件改变世界状态。"
+    ],
+    "experiment": [
+      "官方披露 720p、24 FPS 的实时生成。",
+      "官方称可保持一致性几分钟。",
+      "示例涵盖物理现象、自然生态、动画和虚构场景。"
+    ],
+    "limits": [
+      "官方列出的限制包括交互动作集合有限、精确真实世界模拟仍有差距、长时间一致性仍需提升。"
+    ]
+  }
+}

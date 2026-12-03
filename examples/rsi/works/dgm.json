@@ -1,0 +1,45 @@
+{
+  "id": "dgm",
+  "name": "Darwin Gödel Machine",
+  "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+  "kind": "paper",
+  "date": "2025-05",
+  "org": "University of British Columbia、Vector Institute、Sakana AI",
+  "venue": "ICLR 2026",
+  "url": "https://arxiv.org/abs/2505.22954",
+  "track": "agent",
+  "tags": [
+    "智能体脚手架",
+    "固定模型",
+    "分支搜索",
+    "对照实验",
+    "后继接任"
+  ],
+  "contrib": "保留不同代的编程智能体，让旧版本也能产生新分支，并与固定改进器比较。",
+  "problem": "若只让当前最高分的版本继续，自改过的系统可能错过暂时降分、却能启发更好后代的工具或策略。",
+  "idea": "从历史档案抽取父代，让父代修改自己的代码并评估子代。与始终用初始代理进行修改、以及只沿单条最近谱系迭代的方案比较。",
+  "result": "各编码实验运行 80 次迭代后，SWE-bench Verified 的论文分阶段子集得分从 20.0% 到 50.0%。把初始和最佳代理另放到完整 Polyglot 评估，pass@1 从 14.2% 到 30.7%。",
+  "caveat": "80 次生成分布在多个分支。SWE-bench 的 50.0% 对应分阶段子集，强候选最多测 200 题；Polyglot 搜索子集和全量复测口径也不同。",
+  "builds_on": [
+    "adas",
+    "sica"
+  ],
+  "source": "fulltext",
+  "source_note": "核对 arXiv v1（2025-05-29）、v3 首页和 §§4.1–4.4、图 2–3、附录 A.3 表 1 与附录 E。机构为论文主要研究单位。会议据 ICLR 2026 官方目录。数值为作者报告。",
+  "verified": true,
+  "audited": true,
+  "detail": {
+    "background": "解题和修改自身框架都是编程任务，因此新工具可能同时帮到两者。保存多个分支使系统能重新探索被暂时低估的版本。",
+    "method": [
+      "两个任务的自改阶段都用冻结的 Claude 3.5 Sonnet；验证 SWE-bench 时也用它，Polyglot 的任务执行器为 o3-mini。",
+      "固定改进器对照复现 ADAS 的思路。另一个对照保留自改，但只从最近仍能工作的版本接续。"
+    ],
+    "experiment": [
+      "Polyglot 的搜索子集从 14.0% 到 38.0%，完整基准复测从 14.2% 到 30.7%。",
+      "在 SWE-bench 搜索实验中，固定改进器为 39.0%，模仿 SICA 改为每次只选当前最好的父代得 39.7%，完整 DGM 得 50.0%。作者也在胜出谱系中看到中间版本暂时退步。"
+    ],
+    "limits": [
+      "研究检验有限预算下的代码系统。评测、基础模型与档案管理仍由实验者给定，峰值曲线还受候选筛选影响。"
+    ]
+  }
+}
